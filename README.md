@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="https://lh3.googleusercontent.com/M9iR9p8ZS_8GS2GMD5QK--_LvCaJ8Oplk0g9XMHN78Uf5eCw0pdAV6KSw0dO5RW9MJk" alt="readme header"/>
 </p>
@@ -29,6 +31,8 @@ I tried to use many up-to-date approaches and technologies while developing this
 *Glide
 
 *Hilt
+
+*Kotlin
 
 *Material 3
 
